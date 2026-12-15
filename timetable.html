@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>College Time Table</title>
+
+    <style>
+
+        table {
+
+            border-collapse: collapse;
+
+            text-align: center;
+
+            margin: auto;
+
+        }
+
+        th, td {
+
+            border: 1px solid black;
+
+            padding: 10px;
+
+        }
+
+        th {
+
+            font-weight: bold;
+
+        }
+
+        .cyan {
+
+            background-color: cyan;
+
+            font-weight: bold;
+
+        }
+
+        .red {
+
+            background-color: red;
+
+            font-weight: bold;
+
+        }
+
+        .green {
+
+            background-color: lime;
+
+            font-weight: bold;
+
+        }
+
+        .yellow {
+
+            background-color: yellow;
+
+            font-weight: bold;
+
+        }
+
+        .break, .lunch {
+
+            font-weight: bold;
+
+            width: 35px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h2 align="center">TIME TABLE</h2>
+
+<table>
+
+    <tr>
+
+        <th rowspan="2">Day of<br>week</th>
+
+        <th>Period 1<br>09:20 AM</th>
+
+        <th>Period 2<br>10:10 AM</th>
+
+        <th rowspan="2">11:00 AM<br>11:10 AM</th>
+
+        <th>Period 3<br>11:10 AM</th>
+
+        <th>Period 4<br>12:00 PM</th>
+
+        <th rowspan="2">12:50 PM<br>01:30 PM</th>
+
+        <th>Period 5<br>01:30 PM</th>
+
+        <th>Period 6<br>02:20 PM</th>
+
+        <th>Period 7<br>03:05 PM</th>
+
+    </tr>
+
+    <tr>
+
+        <th>10:10 AM</th>
+
+        <th>11:00 AM</th>
+
+        <th>12:00 PM</th>
+
+        <th>12:50 PM</th>
+
+        <th>02:20 PM</th>
+
+        <th>03:05 PM</th>
+
+        <th>03:50 PM</th>
+
+    </tr>
+
+    <!-- MONDAY -->
+
+    <tr>
+
+        <th>MON</th>
+
+        <td colspan="2" class="cyan">BC LAB</td>
+
+        <td rowspan="6" class="break">B<br>R<br>E<br>A<br>K</td>
+
+        <td>DAA</td>
+
+        <td>GS</td>
+
+        <td rowspan="6" class="lunch">L<br>U<br>N<br>C<br>H</td>
+
+        <td>ATC</td>
+
+        <td>DBMS</td>
+
+        <td>Remedial/Library</td>
+
+    </tr>
+
+    <!-- TUESDAY -->
+
+    <tr>
+
+        <th>TUE</th>
+
+        <td>DBMS</td>
+
+        <td>DBMS</td>
+
+        <td colspan="2" class="red">LAB</td>
+
+        <td>ATC</td>
+
+        <td>JP</td>
+
+        <td>Sports</td>
+
+    </tr>
+
+    <!-- WEDNESDAY -->
+
+    <tr>
+
+        <th>WED</th>
+
+        <td colspan="2">DAA</td>
+
+        <td>JP</td>
+
+        <td>DBMS</td>
+
+        <td colspan="3" class="yellow">JP LAB</td>
+
+    </tr>
+
+    <!-- THURSDAY -->
+
+    <tr>
+
+        <th>THU</th>
+
+        <td>ATC</td>
+
+        <td class="green">CODING</td>
+
+        <td colspan="2" class="green">LAB</td>
+
+        <td>JP</td>
+
+        <td colspan="2">OE</td>
+
+    </tr>
+
+    <!-- FRIDAY -->
+
+    <tr>
+
+        <th>FRI</th>
+
+        <td>JP</td>
+
+        <td>ATC</td>
+
+        <td>GS</td>
+
+        <td>DBMS</td>
+
+        <td>DAA</td>
+
+        <td colspan="2">OE</td>
+
+    </tr>
+
+    <!-- SATURDAY -->
+
+    <tr>
+
+        <th>SAT</th>
+
+        <td>DAA</td>
+
+        <td>JP</td>
+
+        <td>DBMS</td>
+
+        <td>ATC</td>
+
+        <td colspan="3"><b>Minor Project (MP) / Counseling (C)</b></td>
+
+    </tr>
+
+</table>
+
+</body>
+
+</html>
